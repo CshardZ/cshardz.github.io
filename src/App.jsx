@@ -1,41 +1,19 @@
-import { useEffect, useState } from 'react'
-import { Sun, Moon, Github, Linkedin, Mail, ArrowUpRight } from 'lucide-react'
+import { Github, Linkedin, Mail, ArrowUpRight } from 'lucide-react'
 import data from './data.json'
 
 const Dev = () => <span className="text-[13px] font-extrabold tracking-tight">DEV</span>
 const icons = { linkedin: Linkedin, github: Github, mail: Mail, devto: Dev }
 
 export default function App() {
-  const [dark, setDark] = useState(() => document.documentElement.classList.contains('dark'))
-
-  useEffect(() => {
-    document.documentElement.classList.toggle('dark', dark)
-    try { localStorage.setItem('theme', dark ? 'dark' : 'light') } catch {}
-  }, [dark])
-
   const initials = data.name.split(' ').map((w) => w[0]).slice(0, 2).join('')
-  const chip = 'glass rounded-lg'
 
   return (
-    <div className="page-shell relative flex h-dvh items-center justify-center overflow-hidden px-4 pb-3 pt-16 font-sans sm:px-5">
+    <div className="page-shell relative flex h-dvh items-center justify-center overflow-hidden px-4 py-3 font-sans sm:px-5">
       <div aria-hidden className="ambient-layer pointer-events-none absolute inset-0 z-0 overflow-hidden">
         <div className="background-orb absolute -left-44 -top-40 h-[36rem] w-[36rem] rounded-full blur-[80px]" style={{ background: 'radial-gradient(circle, var(--orb-one) 0%, transparent 68%)' }} />
         <div className="background-orb absolute -bottom-44 -right-40 h-[38rem] w-[38rem] rounded-full blur-[80px]" style={{ background: 'radial-gradient(circle, var(--orb-two) 0%, transparent 68%)' }} />
         <div className="background-orb absolute left-[32%] top-[24%] h-[30rem] w-[30rem] rounded-full blur-[80px]" style={{ background: 'radial-gradient(circle, var(--orb-three) 0%, transparent 68%)' }} />
       </div>
-
-      <header className="fixed inset-x-0 top-0 z-20 flex items-center justify-end p-3 sm:p-4">
-        <button
-          type="button"
-          onClick={() => setDark(!dark)}
-          aria-label={dark ? 'Switch to light theme' : 'Switch to dark theme'}
-          aria-pressed={dark}
-          className={`${chip} theme-toggle relative flex h-10 w-10 cursor-pointer items-center justify-center`}
-        >
-          <Sun size={18} aria-hidden="true" className={`theme-icon ${dark ? 'theme-icon-visible' : ''}`} />
-          <Moon size={18} aria-hidden="true" className={`theme-icon ${dark ? '' : 'theme-icon-visible'}`} />
-        </button>
-      </header>
 
       <main className="relative z-10 w-full max-w-xl">
         <article className="glass profile-card rise overflow-hidden rounded-lg">
