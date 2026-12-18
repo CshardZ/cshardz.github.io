@@ -1,0 +1,14 @@
+{
+  "name": "Vivek Nayak",
+  "role": "Data Engineer",
+  "avatar": "",
+  "about": [
+    "Curious about modern tech and where it’s heading. Mostly here to learn, build, experiment, and figure things out along the way."
+  ],
+  "links": [
+    { "label": "LinkedIn", "icon": "linkedin", "url": "https://linkedin.com/in/vivek-nayak-manur" },
+    { "label": "Dev.to", "icon": "devto", "url": "https://dev.to/cshardz" },
+    { "label": "GitHub", "icon": "github", "url": "https://github.com/cshardz" },
+    { "label": "Email", "icon": "mail", "url": "mailto:vivekhubstrt@gmail.com" }
+  ]
+}
