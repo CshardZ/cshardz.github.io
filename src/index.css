@@ -143,6 +143,13 @@ body {
   .about-panel > div { font-size: 0.8125rem; line-height: 1.35; }
   .page-shell nav a { padding-top: 0.25rem; padding-bottom: 0.25rem; }
 }
+@media (max-width: 767px) {
+  .experience-meta {
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+  }
+}
 @media (prefers-reduced-motion: reduce) {
   .rise { animation: none; }
   .profile-card, .avatar-shell, .tile { transition: none; }

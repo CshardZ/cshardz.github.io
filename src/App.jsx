@@ -54,7 +54,7 @@ export default function App() {
                       href={url}
                       target="_blank"
                       rel="noreferrer"
-                      className="education-item project-card block rounded-lg p-3 sm:p-4"
+                      className="education-item project-card block rounded-md p-3 sm:p-4"
                     >
                       <h3 className="text-[15px] font-bold">{title}</h3>
                       <p className="mt-2 text-[13px] leading-relaxed text-mute">{description}</p>
@@ -74,7 +74,7 @@ export default function App() {
                   key={label}
                   href={url}
                   {...(external && { target: '_blank', rel: 'noreferrer' })}
-                  className="glass tile flex flex-col items-center gap-1.5 rounded-lg px-1.5 py-2.5 text-[13px] font-semibold sm:gap-2 sm:px-3 sm:py-3"
+                  className="glass tile flex flex-col items-center gap-1.5 rounded-md px-1.5 py-2.5 text-[13px] font-semibold sm:gap-2 sm:px-3 sm:py-3"
                 >
                   <span className="flex h-8 w-8 items-center justify-center rounded-md bg-[var(--icon-bg)]"><Icon size={17} /></span>
                   {label}
@@ -90,7 +90,7 @@ export default function App() {
             <div className="experience-list mt-4 space-y-3">
               {data.experience.length > 0 ? data.experience.map(({ role, company, dateRange, description }, index) => (
                 <article key={`${role}-${company}-${index}`} className="experience-item rounded-lg p-4">
-                  <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
+                  <div className="experience-meta flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
                     <h3 className="text-[15px] font-bold">{role}</h3>
                     <p className="text-[13px] font-medium text-mute">{dateRange}</p>
                   </div>
