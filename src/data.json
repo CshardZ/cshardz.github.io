@@ -1,9 +1,47 @@
 {
   "name": "Vivek Nayak",
-  "role": "Data Engineer",
+  "role": "Software Engineer",
   "avatar": "",
   "about": [
     "Curious about modern tech and where it’s heading. Mostly here to learn, build, experiment, and figure things out along the way."
+  ],
+  "featured": [
+    {
+      "title": "Project 1",
+      "description": "Add a short project description.",
+      "url": "https://google.com"
+    },
+    {
+      "title": "Project 2",
+      "description": "Add a short project description.",
+      "url": "https://google.com"
+    }
+  ],
+  "education": [
+    {
+      "degree": "MCA",
+      "institute": "Manipal Institute of Technology",
+      "dateRange": "June 2022 – June 2025"
+    },
+    {
+      "degree": "BCA",
+      "institute": "Mangalore University",
+      "dateRange": "June 2025 – June 2027"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Software Engineer",
+      "company": "XYZ Company",
+      "dateRange": "May 2005 – August 2025",
+      "description": ""
+    },
+    {
+      "role": "Hacker",
+      "company": "XYZ Company",
+      "dateRange": "May 2005 – August 2025",
+      "description": ""
+    }
   ],
   "links": [
     { "label": "LinkedIn", "icon": "linkedin", "url": "https://linkedin.com/in/vivek-nayak-manur" },
