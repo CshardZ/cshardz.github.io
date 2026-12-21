@@ -149,6 +149,21 @@ body {
     align-items: flex-start;
     justify-content: flex-start;
   }
+
+  .glass,
+  .about-panel,
+  .experience-item,
+  .education-item {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+
+  .background-orb {
+    width: 24rem;
+    height: 24rem;
+    filter: none;
+    opacity: 0.55;
+  }
 }
 @media (prefers-reduced-motion: reduce) {
   .rise { animation: none; }
