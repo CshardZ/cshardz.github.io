@@ -3,43 +3,37 @@
   "role": "Software Engineer",
   "avatar": "",
   "about": [
-    "Curious about modern tech and where it’s heading. Mostly here to learn, build, experiment, and figure things out along the way."
+    "Curious about modern tech, AI, and data, and how they’re shaping the future. Here to keep learning, experiment, build things, and see where curiosity leads."
   ],
   "featured": [
     {
-      "title": "Project 1",
-      "description": "Add a short project description.",
-      "url": "https://google.com"
+      "title": "PyCTSS Terminal",
+      "description": "A centralized terminal session system.",
+      "url": "https://github.com/CshardZ/PyCTSS-Terminal"
     },
     {
-      "title": "Project 2",
-      "description": "Add a short project description.",
-      "url": "https://google.com"
+      "title": "CloudShare",
+      "description": "A file-sharing platform to upload, access and share files.",
+      "url": "https://github.com/CshardZ/CloudShare"
     }
   ],
   "education": [
     {
       "degree": "MCA",
       "institute": "Manipal Institute of Technology",
-      "dateRange": "June 2022 – June 2025"
+      "dateRange": "2025 – 2027"
     },
     {
       "degree": "BCA",
       "institute": "Mangalore University",
-      "dateRange": "June 2025 – June 2027"
+      "dateRange": "2022 – 2025"
     }
   ],
   "experience": [
     {
       "role": "Software Engineer",
-      "company": "XYZ Company",
-      "dateRange": "May 2005 – August 2025",
-      "description": ""
-    },
-    {
-      "role": "Hacker Engineer",
-      "company": "XYZ Company",
-      "dateRange": "May 2005 – August 2025",
+      "company": "Anmaya Technologies Pvt Ltd",
+      "dateRange": "Jun 2025 – Aug 2025",
       "description": ""
     }
   ],
